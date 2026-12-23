@@ -88,7 +88,7 @@ void Score(int Arr[], int n)
 int main() {
 	_setmode(_fileno(stdin), _O_U16TEXT);
 	_setmode(_fileno(stdout), _O_U16TEXT);
-	/*
+	
 	int month1, day1, year1;
 	int month2, day2, year2;
 	std::cout << "Введите год";
@@ -105,7 +105,7 @@ int main() {
 	std::cout << "Введите день2";
 	std::cin >> day2;
 	int totalday = dayTotal(year1, month1, day1, year2, month2, day2);
-	std::cout << totalday;*/
+	std::cout << totalday;
 	const int n = 10;
 	int Arr[n]{ 10, 2, 31, 4, -4, 6, -1, 15, 1, 2 };
 	std::cout << Summ(Arr, n);
